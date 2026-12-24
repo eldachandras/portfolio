@@ -1,2 +1,11 @@
+# Pages may be indexed; images may not.
+# Note: crawlers only read robots.txt at the root of the domain.
 User-agent: *
+Allow: /
+Allow: /images/og-image.jpg
+Allow: /portfolio/images/og-image.jpg
+Disallow: /images/
+Disallow: /portfolio/images/
+
+User-agent: Googlebot-Image
 Disallow: /

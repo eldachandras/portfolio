@@ -1,2 +1,4 @@
-/*
-  X-Robots-Tag: noindex, nofollow, noimageindex
+/images/*
+  X-Robots-Tag: noimageindex, noindex
+/portfolio/images/*
+  X-Robots-Tag: noimageindex, noindex
